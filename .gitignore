@@ -3,3 +3,4 @@ dist/
 *.ablx
 .env
 vendor/
+.DS_Store
